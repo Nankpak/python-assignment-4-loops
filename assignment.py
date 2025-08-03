@@ -64,17 +64,17 @@ for student in (students):
     else:
         low_performance.append(records)
     print("***************************")
-    print("   HIGH PERFORMANCE        ")
+    print("*  HIGH PERFORMANCE       *")
     print("***************************")
     for i in high_performance:
         print(i)
     print("***************************")
-    print("   AVERAGE PERFORMANCE     ")
+    print("*   AVERAGE PERFORMANCE   *")
     print("***************************")
     for x in average_performance:
         print(x)
     print("***************************")
-    print("   LOW PERFORMANCE         ")
+    print("*   LOW PERFORMANCE       *")
     print("***************************")
     for y in low_performance:
         print(y)
